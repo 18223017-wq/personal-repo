@@ -1,0 +1,15 @@
+,FinalObjective,FinalObjective,FinalObjective,FinalObjective,FinalContainers,FinalContainers,FinalContainers,FinalContainers,Duration,Duration
+,mean,std,min,max,mean,std,min,max,mean,std
+ConfigKey,,,,,,,,,,
+MR1_ControlGen_VaryPop_Pop1.0,-12.05,0.0,-12.05,-12.05,13.0,0.0,13,13,0.32,0.01
+MR1_ControlGen_VaryPop_Pop2.0,-12.05,0.0,-12.05,-12.05,13.0,0.0,13,13,0.56,0.01
+MR1_ControlGen_VaryPop_Pop3.0,-12.05,0.0,-12.05,-12.05,13.0,0.0,13,13,1.23,0.02
+MR1_ControlPop_VaryGen_Gen1.0,-12.05,0.0,-12.05,-12.05,13.0,0.0,13,13,0.16,0.01
+MR1_ControlPop_VaryGen_Gen2.0,-12.05,0.0,-12.05,-12.05,13.0,0.0,13,13,0.32,0.01
+MR1_ControlPop_VaryGen_Gen3.0,-12.05,0.0,-12.05,-12.05,13.0,0.0,13,13,0.63,0.0
+MR2_ControlGen_VaryPop_Pop1.0,-12.05,0.0,-12.05,-12.05,13.0,0.0,13,13,0.32,0.03
+MR2_ControlGen_VaryPop_Pop2.0,-12.05,0.0,-12.05,-12.05,13.0,0.0,13,13,0.55,0.02
+MR2_ControlGen_VaryPop_Pop3.0,-12.05,0.0,-12.05,-12.05,13.0,0.0,13,13,1.18,0.02
+MR2_ControlPop_VaryGen_Gen1.0,-12.05,0.0,-12.05,-12.05,13.0,0.0,13,13,0.16,0.0
+MR2_ControlPop_VaryGen_Gen2.0,-12.05,0.0,-12.05,-12.05,13.0,0.0,13,13,0.34,0.01
+MR2_ControlPop_VaryGen_Gen3.0,-12.05,0.0,-12.05,-12.05,13.0,0.0,13,13,0.63,0.02
